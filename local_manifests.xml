@@ -45,9 +45,6 @@
  <!-- Dolby -->
  <project path="hardware/dolby" name="hardware_dolby" remote="mayuresh-sources" revision="sony-1.0" />
 
- <!-- Keys -->
- <project path="vendor/lineage-priv/keys" name="vendor_lineage-priv_keys" remote="mayuresh" revision="15" />
-
  <!-- Kanged from Vedraj🫠 -->
 	
 </manifest>
