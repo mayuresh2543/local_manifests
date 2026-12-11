@@ -48,12 +48,6 @@
  <!-- Dolby -->
  <project path="hardware/dolby" name="hardware_dolby" remote="mayuresh-sources" revision="sony-A17" />
 
- <!-- Dolby UI -->
- <project path="packages/apps/DolbyUI" name="packages_apps_DolbyUI" remote="mayuresh-sources" revision="a" />
-
- <!-- Keys -->
- <project path="vendor/yaap/signing/keys" name="vendor_yaap_signing_keys" remote="mayuresh" revision="main" />
-
  <!-- Kanged from Vedraj🫠 -->
 	
 </manifest>
