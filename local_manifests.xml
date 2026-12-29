@@ -30,6 +30,9 @@
  <!-- Tree -->
  <project path="device/xiaomi/stone" name="device_xiaomi_stone_74" remote="mayuresh" revision="lineage-24.0" />
 
+ <!-- Tree -->
+ <project path="hardware/qcom-caf/sm6375" name="hardware_qcom_sm6375_74" remote="mayuresh" revision="17" />
+
  <!-- Kernel -->
  <project path="device/xiaomi/stone-kernel" name="device_xiaomi_stone-kernel" remote="mayuresh" revision="17" />
 
